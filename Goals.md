@@ -17,7 +17,7 @@ Similar project: http://mahdif.github.io/alphabets-game/ (live app) https://gith
   * Option A: record self, spouse, children
   * Option B: [find](https://www.google.com/search?q=sound+files+for+each+letter+of+alphabet) FLOSS-friendly file (think wikimedia)
     * https://evolution.voxeo.com/library/audio/prompts/alphabet/index.jsp : Short audio files; not as clear as I'd like
-    * 
+    * https://freesound.org/people/tim.kahn/packs/4371/ female voice, clear with trailing silence. Q: licensing?
 * Add sound files to repository
 * Update licensing information (if necessary)
 * Q: Would it be better to load sound files during initalization, or to wait until a sound file is requested the first time, and then go grab it?  
