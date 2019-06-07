@@ -15,7 +15,7 @@ Similar project: http://mahdif.github.io/alphabets-game/ (live app) https://gith
 ## Hear letter sounds
 * Create sound files 
   * Option A: record self, spouse, children
-  * Option B: find FLOSS-friendly file (think wikimedia)
+  * Option B: [find](https://www.google.com/search?q=sound+files+for+each+letter+of+alphabet) FLOSS-friendly file (think wikimedia)
     * https://evolution.voxeo.com/library/audio/prompts/alphabet/index.jsp : Short audio files; not as clear as I'd like
     * 
 * Add sound files to repository
